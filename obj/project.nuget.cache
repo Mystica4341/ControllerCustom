@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "jLi0Ou1YNJU=",
+  "success": true,
+  "projectFilePath": "D:\\Develop\\Controller\\LkickBridge.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\phudo\\.nuget\\packages\\microsoft.net.illink.tasks\\9.0.6\\microsoft.net.illink.tasks.9.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}

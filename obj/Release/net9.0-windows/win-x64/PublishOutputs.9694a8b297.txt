@@ -1,0 +1,2 @@
+D:\Develop\Controller\publish\LkickBridge.pdb
+D:\Develop\Controller\publish\LkickBridge.exe
